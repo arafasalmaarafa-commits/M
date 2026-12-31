@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About ASMS | Admission Support for Medical Students</title>
+    <meta
+      name="description"
+      content="Learn about ASMS, a centralized medical opportunities discovery and application support platform."
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="About ASMS | Admission Support for Medical Students" />
+    <meta
+      property="og:description"
+      content="Learn about ASMS, a centralized medical opportunities discovery and application support platform."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      (function () {
+        try {
+          const t = localStorage.getItem('asms_theme');
+          const dark = t ? t === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+        } catch (e) {}
+      })();
+    </script>
+    <script>
+      try {
+        if (localStorage.getItem("asms-lang") === "ar") {
+          document.documentElement.lang = "ar";
+          document.documentElement.dir = "rtl";
+        }
+      } catch (e) {}
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "ASMS — Admission Support for Medical Students",
+        "url": "https://example.com",
+        "contactPoint": { "@type": "ContactPoint", "telephone": "+201013385097", "contactType": "customer support" }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="navbar">
+      <a href="index.html" class="brand">
+        <img src="Logo.jpeg" alt="ASMS Logo" class="logo" />
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+
+        <div class="dropdown">
+          <button type="button" class="dropdown-btn" aria-expanded="false" aria-haspopup="true">
+            <span>Opportunities</span><span class="caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div class="dropdown-menu">
+            <a href="conferences.html">Conferences</a>
+            <a href="volunteering.html">Volunteering</a>
+            <a href="electives.html">Electives</a>
+            <a href="research.html">Research</a>
+            <a href="courses.html">Courses</a>
+            <a href="scholarships.html">Scholarships</a>
+          </div>
+        </div>
+
+        <a href="support.html">Support</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+
+<div class="nav-end">
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button class="lang-btn" type="button" data-lang="en" aria-pressed="true">EN</button>
+    <button class="lang-btn" type="button" data-lang="ar" aria-pressed="false">AR</button>
+  </div>
+  <div class="theme-switch" role="group" aria-label="Theme">
+    <button class="theme-btn" type="button" data-theme-toggle data-theme-val="light" aria-pressed="true" aria-label="Light mode">☀️</button>
+    <button class="theme-btn" type="button" data-theme-toggle data-theme-val="dark" aria-pressed="false" aria-label="Dark mode">🌙</button>
+  </div>
+</div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <div class="eyebrow">About the platform</div>
+          <h1>ASMS — Admission Support for Medical Students</h1>
+          <p class="muted">
+            A centralized discovery and application-support hub for medical students, interns and recent graduates.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="container detail-grid">
+          <div>
+            <img
+              src="assets/images/students.webp"
+              alt="Medical students working together in a clinical education setting"
+              class="detail-cover"
+            />
+            <h2>Our purpose</h2>
+            <p>
+              Medical students often find opportunities scattered across institution websites, conference announcements and
+              research networks. ASMS brings these pathways into one organized directory and explains each listing through four
+              practical sections: overview, requirements, benefits and how to apply.
+            </p>
+            <h2>How we work</h2>
+            <p>
+              We aim to make opportunity information easier to understand and help students navigate application steps. The
+              official host remains responsible for its program details, selection process, fees, funding and final decisions.
+            </p>
+          </div>
+          <aside class="panel">
+            <h2>Our principles</h2>
+            <ul class="checklist">
+              <li>Clear, structured information</li>
+              <li>Direct links to official application sources</li>
+              <li>Transparent distinction between examples and verified calls</li>
+              <li>Accessible human support</li>
+              <li>No invented credentials, addresses or testimonials</li>
+            </ul>
+            <a class="btn btn-primary" href="support.html">Contact ASMS</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="brand" style="color: white">
+              <span class="brand-mark">⚕</span>
+              <span>ASMS<small style="color: #cbd5e1">Admission Support for Medical Students</small></span>
+            </div>
+            <p>Discover opportunities. Understand requirements. Apply with confidence.</p>
+            <p>Human application support through WhatsApp and Telegram.</p>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="opportunities.html">Opportunities</a>
+            <a href="conferences.html">Conferences</a>
+            <a href="volunteering.html">Volunteering</a>
+            <a href="electives.html">Electives</a>
+            <a href="research.html">Research</a>
+          </div>
+          <div>
+            <h3>Categories</h3>
+            <a href="conferences.html">Conferences</a>
+            <a href="volunteering.html">Volunteering</a>
+            <a href="electives.html">Electives</a>
+            <a href="research.html">Research</a>
+            <a href="courses.html">Courses</a>
+            <a href="scholarships.html">Scholarships</a>
+          </div>
+          <div>
+            <h3>Contact & Resources</h3>
+            <a href="support.html">Application Support</a>
+            <a href="guides.html">Guides & Tips</a>
+            <a href="faq.html">FAQ</a>
+            <a href="https://wa.me/201013385097" target="_blank" rel="noopener">WhatsApp: +201013385097</a>
+            <a href="https://t.me/+201013385097" target="_blank" rel="noopener">Telegram: +201013385097</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year"></span> ASMS — Admission Support for Medical Students.</span>
+          <span>Opportunity information must be verified with the official provider.</span>
+        </div>
+      </div>
+    </footer>
+    <div class="floating">
+      <a
+        class="float-btn"
+        href="https://wa.me/201013385097?text=Hello%20ASMS%2C%20I%20need%20application%20support."
+        target="_blank"
+        rel="noopener"
+        >☏ WhatsApp Support</a
+      >
+      <a class="float-btn telegram" href="https://t.me/+201013385097" target="_blank" rel="noopener">➤ Telegram</a>
+    </div>
+    <button class="backtop" id="backtop" aria-label="Back to top">↑</button>
+    <script src="js/data.js"></script>
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

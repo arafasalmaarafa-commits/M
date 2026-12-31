@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/index.html</loc></url>
+  <url><loc>https://example.com/opportunities.html</loc></url>
+  <url><loc>https://example.com/conferences.html</loc></url>
+  <url><loc>https://example.com/volunteering.html</loc></url>
+  <url><loc>https://example.com/electives.html</loc></url>
+  <url><loc>https://example.com/research.html</loc></url>
+  <url><loc>https://example.com/courses.html</loc></url>
+  <url><loc>https://example.com/scholarships.html</loc></url>
+  <url><loc>https://example.com/opportunity-detail.html</loc></url>
+  <url><loc>https://example.com/support.html</loc></url>
+  <url><loc>https://example.com/about.html</loc></url>
+  <url><loc>https://example.com/guides.html</loc></url>
+  <url><loc>https://example.com/faq.html</loc></url>
+</urlset>
